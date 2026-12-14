@@ -1,7 +1,7 @@
 "use client";
 import { MouseEvent, useEffect } from "react";
 import Link from "next/link";
-import { navLinks, socialeList } from "@/data/navList";
+import { getNavLinks, socialeList } from "@/data/navList";
 import {  Zilla_Slab } from 'next/font/google';
 import { CloseModal } from "@/type/type";
 
@@ -9,7 +9,10 @@ import { CloseModal } from "@/type/type";
 const zilla = Zilla_Slab({subsets: ['latin'], weight: ['700']})
 
 
-const BurgerMenu = ({ togleModal }: CloseModal) => {
+const BurgerMenu = ({
+  togleModal,
+  navLinks,
+}: CloseModal & { navLinks: { title: string; href: string }[] }) => {
   const handleOverlayClick = (event: MouseEvent<HTMLDivElement>) => {
     if (event.currentTarget === event.target) {
       togleModal();
@@ -47,8 +50,8 @@ const BurgerMenu = ({ togleModal }: CloseModal) => {
         </button>
         <div className="flex gap-3 pl-6 items-center border-b border-red md:gap-10">
         <ul className="flex flex-col gap-5">
-          {socialeList.map(({link, href}) => <li key={href}>
-            <Link href={link} rel="noopener noreferrer" target='_blank' className="block text-red rounded-full p-1 transition-all duration-300 hover:bg-red hover:text-white focus:bg-red focus:text-white">
+          {navLinks.map(({title, href}) => <li key={href}>
+            <Link href={title} rel="noopener noreferrer" target='_blank' className="block text-red rounded-full p-1 transition-all duration-300 hover:bg-red hover:text-white focus:bg-red focus:text-white">
              <svg aria-label="icon sociale network" className="w-[38px] h-[38px] fill-current text-current">
          <use href={href}></use>
              </svg>

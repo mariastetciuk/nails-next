@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { Montserrat } from 'next/font/google'
-import './globals.css'
+import '../globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import Head from 'next/head'
@@ -24,19 +24,19 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="uk">
+    <html lang="cs">
       <Head>
         <link rel='canonical' href='https://beautifulnails.if.ua/' />
       </Head>
       <body className={montserrat.className}>
         <header>
-        <Header />
+        <Header locale="cs" />
         </header>
         <main>
         {children}
         </main>
         <footer>
-          <Footer />
+          <Footer locale="cs"/>
         </footer>
         </body>
     </html>

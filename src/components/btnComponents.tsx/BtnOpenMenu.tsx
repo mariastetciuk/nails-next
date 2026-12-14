@@ -2,11 +2,13 @@
 import { useState, useEffect } from "react";
 import OpenBurgerMenuIcon from "../icons/OpenBurgerMenuIcon"
 import BurgerMenu from "../BurgerMenu";
+import { getNavLinks } from "@/data/navList";
 
 
 
-const BtnOpenMenu = () => {
+const BtnOpenMenu = ({ locale }: { locale: 'cs' | 'uk' }) => {
     const [showButton, setShowButton] = useState(false);
+    const navLinks = getNavLinks(locale)
 
     useEffect(() => {
       const handleScroll = () => {
@@ -31,7 +33,7 @@ return (
     <button type='button' aria-label="open menu" onClick={togleModal} className="py-1 px-2 rounded-md bg-red bg-opacity-60 text-white">
         <OpenBurgerMenuIcon />
     </button>
-    {isShowMenu && <BurgerMenu  togleModal={togleModal}/>}
+    {isShowMenu && <BurgerMenu  togleModal={togleModal} navLinks={navLinks}/>}
 </div>
     </div>
 )

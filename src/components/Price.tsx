@@ -6,8 +6,20 @@ import { motion } from "framer-motion";
 import OrderService from "./OrderService";
 import { useState } from "react";
 import { useWidth } from "@/hook/useWidth";
+import { cs } from '@/data/translations/cs'
+import { uk } from '@/data/translations/uk'
 
-const Price = () => {
+const Price = ({ locale }: { locale: 'cs' | 'uk' }) => {
+  const { services } = locale === 'cs' ? cs : uk
+  const serviceCards =
+    locale === 'cs'
+      ? price.map((item) => ({
+          ...item,
+          title: cs.services.titles[item.id] ?? item.title,
+          description: cs.services.description[item.id] ?? item.title,
+        }))
+      : price
+
   const currentWidth = useWidth()
  const [isPriceItem, setIsPriceItem] = useState(true)
   return (
@@ -20,7 +32,7 @@ const Price = () => {
           transition={{ ease: "easeOut", duration: 1 }}
         >
           <h2 className="relative text-center uppercase leading-[31px] font-extrabold text-red text-[84px] sm:leading-[35px] sm:text-[90px] text-opacity-70 mb-[80px] md:w-[500px] md:mx-auto md:leading-[59px] md:text-[130px] md:mb-[100px] lg:text-[200px] lg:mb-[90px] lg:w-[700px] lg:pt-[40px] lg:leading-[75px]">
-            наші{" "}
+            {services.headingFirst}{" "}
             <motion.div
               viewport={{ once: true }}
               initial={{ opacity: 0, x: 350 }}
@@ -28,14 +40,14 @@ const Price = () => {
               transition={{ ease: "easeOut", duration: 1 }}
             >
               <span className=" font-bold left-1/2 -translate-x-1/2 text-black text-[45px] sm:text-[50px] md:text-[85px] text-opacity-1 md:-bottom-[102px] lg:bottom-0 lg:text-[110px]">
-                послуги
+                {services.headingSecond}
               </span>
             </motion.div>
           </h2>
         </motion.div>
 
         <ul className="flex flex-wrap gap-y-[80px] gap-x-0 g mb-8 md:gap-x-[50px] md:gap-y-[80px] lg:gap-x-8 lg:gap-y-[90px]">
-          {price.map(({ id, title, src, description, price }) => (
+          {serviceCards.map(({ id, title, src, description}) => (
             <li
               key={id}
               className={`${isPriceItem && id > 4 ? 'hidden__item' : ''} mx-auto px-3 relative pt-[80px] text-center bg-lightgrey rounded-3xl w-[250px] h-[250px] sm:px-4 lg:w-[350px] lg:pt-[90px] bg:h-[300px]`}

@@ -7,8 +7,11 @@ import { motion } from 'framer-motion'
 import "swiper/css";
 import "swiper/css/effect-coverflow";
 import "@/style/swiper.css"
+import { cs } from '@/data/translations/cs'
+import { uk } from '@/data/translations/uk'
 
-const Gallery = () => {
+const Gallery = ({ locale }: { locale: 'cs' | 'uk' }) => {
+  const { gallerys } = locale === 'cs' ? cs : uk
   return (
     <section
       id="gallery"
@@ -21,7 +24,7 @@ const Gallery = () => {
           transition={{ ease: "easeOut", duration: 1}}
         >
           <h2 className="relative text-center uppercase leading-[30px] font-extrabold text-red text-[64px] sm:leading-[33px] sm:text-[90px] text-opacity-70 mb-[30px] md:leading-[59px] md:text-[130px] md:mb-[40px] lg:text-[200px] lg:mb-[60px] lg:pt-[40px] lg:leading-[75px]">
-            фото{" "}
+            {gallerys.headingFirst}{" "}
             <motion.div
               viewport={{ once: true }}
               initial={{ opacity: 0, x: 300 }}
@@ -29,7 +32,7 @@ const Gallery = () => {
               transition={{ ease: "easeOut", duration: 1}}
             >
               <span className=" font-bold left-1/2 -translate-x-1/2 text-black text-[45px] sm:text-[50px] md:text-[85px] text-opacity-1 md:-bottom-[102px] lg:bottom-0 lg:text-[110px]">
-                робіт
+                {gallerys.headingSecond}
               </span>
             </motion.div>
           </h2>

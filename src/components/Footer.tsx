@@ -1,5 +1,5 @@
 import { Cinzel } from "next/font/google";
-import { navLinks, socialeList } from "@/data/navList";
+import { getNavLinks, socialeList } from "@/data/navList";
 import Link from "next/link";
 
 const cinzel = Cinzel({ subsets: ["latin"], weight: ["400"] });
@@ -8,7 +8,8 @@ const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeU
   address
 )}`;
 
-const Footer = () => {
+const Footer = ({ locale }: { locale: 'cs' | 'uk' }) => {
+  const navLinks = getNavLinks(locale)
   return (
     <div id="footer" className="overflow-x-hidden bg-red">
       <div className="container text-white py-8 md:py-10 lg:py-12 flex flex-wrap gap-5 text-center md:flex-nowrap md:gap-[90px] lg:gap-[150px] md:text-left">
