@@ -3,16 +3,18 @@
 import { Cinzel } from "next/font/google";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
+import { cs } from '@/data/translations/cs'
+import { uk } from '@/data/translations/uk'
 
 const cinzel = Cinzel({ subsets: ["latin"], weight: ["500"] });
 
-const AboutUs = () => {
+const AboutUs = ({ locale }: { locale: 'cs' | 'uk' }) => {
+  const { about } = locale === 'cs' ? cs : uk
   return (
     <section id="about-us" className="overflow-x-hidden text-red  py-8 md:py-10 lg:py-[60px]">
       <div className="container">
         <h2 className={` mb-8 text-2xl font-medium text-center md:text-4xl md:mb-10`}>
-          {" "}
-          5 ПРИЧИН ОБРАТИ{" "}
+         {about.heading}
           <span
             className={`${cinzel.className} pt-1 text-3xl block md:text-5xl`}
           >
@@ -34,7 +36,7 @@ const AboutUs = () => {
                   transition={{ delay: 0.1, duration: 0.5, ease: "easeOut" }}
                   className="relative"
                 >
-                  У нас майстрині з десятирічним досвідом.
+                  	{about.reasons[0]}
                   <span className="absolute -left-[34px] top-0 block w-4 h-4 rounded-full bg-red "></span>
                 </motion.p>
                 <motion.p
@@ -44,7 +46,7 @@ const AboutUs = () => {
                   transition={{ delay: 0.5, duration: 0.8, ease: "easeOut" }}
                   className="relative"
                 >
-                  Більше 100 кольорів гель-лаків, різноманітний декор.
+                  	{about.reasons[1]}
                   <span className="absolute -left-[34px] top-1 block w-4 h-4 rounded-full bg-red "></span>
                 </motion.p>
                 <motion.p
@@ -54,8 +56,7 @@ const AboutUs = () => {
                   transition={{ delay: 0.9, duration: 0.8, ease: "easeOut" }}
                   className="relative"
                 >
-                  Даємо гарантію на свою роботу, підбираємо носибельний матеріал
-                  відповідно до ваших нігтів.
+                 	{about.reasons[2]}
                   <span className="absolute -left-[34px] top-1 block w-4 h-4 rounded-full bg-red "></span>
                 </motion.p>
               </motion.div>
@@ -108,8 +109,7 @@ const AboutUs = () => {
                   transition={{ delay: 1.3, duration: 0.5, ease: "easeOut" }}
                   className="relative"
                 >
-                  Дотримуємося усіх норм дезинфекції та стерилізації
-                  інструментів, для кожного клієнта окрема одноразова пилочка.
+                 	{about.reasons[3]}
                   <span className="absolute -left-[34px] top-0 block w-4 h-4 rounded-full bg-red "></span>
                 </motion.p>
                 <motion.p
@@ -119,7 +119,7 @@ const AboutUs = () => {
                   transition={{ delay: 1.7, duration: 0.8, ease: "easeOut" }}
                   className="relative"
                 >
-                  Тривалість процедури - 90 хвилин.
+                  	{about.reasons[4]}
                   <span className="absolute -left-[34px] top-2 block w-4 h-4 rounded-full bg-red lg:top-3"></span>
                 </motion.p>
               </motion.div>

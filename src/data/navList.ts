@@ -58,27 +58,27 @@ export const socialeList: Array<SocialLinks> = [
     href: "/sprite.svg#icon-facebook",
   },
   {
-    link: "https://t.me/beautiful_nails_if",
-    href: "/sprite.svg#icon-telegram",
+    link: "https://wa.me/420720137259",
+    href: "/sprite.svg#icon-whatsapp",
   },
-  { link: "viber://add?number=380935893133", href: "/sprite.svg#icon-viber" },
+  { link: "https://youtube.com/@cz.beautifulnails", href: "/sprite.svg#icon-youtube" },
 ];
 
-export const socialeDirect: Array<SocialLinks> = [
-  {
-    link: "https://www.instagram.com/direct/t/17842239836855986",
-    href: "/sprite.svg#icon-instagram",
-  },
-  {
-    link: "https://m.me/beautifulnails.ukraine",
-    href: "/sprite.svg#icon-messenger",
-  },
-  {
-    link: "https://t.me/beautiful_nails_if",
-    href: "/sprite.svg#icon-telegram",
-  },
-  { link: "viber://add?number=380935893133", href: "/sprite.svg#icon-viber" },
-];
+// export const socialeDirect: Array<SocialLinks> = [
+//   {
+//     link: "https://www.instagram.com/direct/t/17842239836855986",
+//     href: "/sprite.svg#icon-instagram",
+//   },
+//   {
+//     link: "https://m.me/beautifulnails.ukraine",
+//     href: "/sprite.svg#icon-messenger",
+//   },
+//   {
+//     link: "https://t.me/beautiful_nails_if",
+//     href: "/sprite.svg#icon-telegram",
+//   },
+//   { link: "viber://add?number=380935893133", href: "/sprite.svg#icon-youtube" },
+// ];
 
 export const response = {
   successfull: {

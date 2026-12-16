@@ -1,4 +1,4 @@
-import { gallery } from "../navList";
+ 
 
 export const cs = {
   navigation: {
@@ -31,5 +31,22 @@ export const cs = {
   gallerys:{
 headingFirst: 'Ukázky',
   headingSecond: 'prací',
-  }
+  },
+  hero: {
+  subtitle: 'Studio manikúry a pedikúry',
+},
+about: {
+  heading: '5 důvodů, proč si vybrat',
+  reasons: [
+    'Přístrojová technika manikúry.',
+    'Více než 100 odstínů gel laků a široký výběr zdobení.',
+    'Na svou práci poskytujeme záruku a materiály vybíráme podle individuálních potřeb vašich nehtů.',
+    'Dodržujeme všechny hygienické normy dezinfekce a sterilizace nástrojů. Pro každou klientku používáme samostatný jednorázový pilník.',
+    'Délka procedury je 90 minut.',
+  ],
+},
+  revievs: {
+  headingFirst: 'Naš',
+  headingSecond: 'recenze',
+},
 }

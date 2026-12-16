@@ -3,7 +3,7 @@ import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import CloseIcon from "../icons/CloseIcon";
 import Link from "next/link";
-import { socialeDirect } from "@/data/navList";
+import { socialeList } from "@/data/navList";
 import BtnOrderCall from "./BtnOrderCall";
 
 const FixedBtn = () => {
@@ -13,8 +13,8 @@ const FixedBtn = () => {
   const images = [
     '/icon/facebook-messe.svg',
     "/icon/instagram.svg",
-    "/icon/telegram.svg",
-    "/icon/viber.svg"
+    "/icon/whatsapp.svg",
+    // "/public/sprite.svg#icon-whatsapp"
   ];
 
   const togglePopUp = () => setisShowPopUp((prev) => !prev);
@@ -71,7 +71,7 @@ const FixedBtn = () => {
           </button>
           {isShowPopUp && (
             <ul className="absolute -top-[245px] flex gap-2 flex-wrap justify-center items-center right-0 w-[50px] md:w-[60px]">
-            {socialeDirect.map(({link, href}) => <li key={href}>
+            {socialeList.map(({link, href}) => <li key={href}>
               <Link href={link}  rel="noopener noreferrer" target='_blank' className="block text-red rounded-full p-2 bg-white transition-all duration-300 hover:bg-red hover:text-white focus:bg-red focus:text-white">
                <svg aria-label="icon sociale network" className="w-[38px] h-[38px] fill-current text-current">
            <use href={href}></use>

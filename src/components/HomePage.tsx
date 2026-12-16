@@ -11,10 +11,10 @@ import Awards from '@/components/Awards'
 export default function HomePage({ locale }: { locale: 'cs' | 'uk' })  {
   return (
     <main className="mx-auto">
-      <Hero />
+      <Hero locale={locale} />
       <Gallery locale={locale}/>
       <Price locale={locale}/>
-      <AboutUs />
+      <AboutUs locale={locale} />
       <Revievs />
       <Awards />
       <Team />

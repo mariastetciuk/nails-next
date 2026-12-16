@@ -1,7 +1,6 @@
 "use client";
 import { MouseEvent, useEffect } from "react";
 import Link from "next/link";
-import { getNavLinks, socialeList } from "@/data/navList";
 import {  Zilla_Slab } from 'next/font/google';
 import { CloseModal } from "@/type/type";
 
@@ -67,7 +66,7 @@ const BurgerMenu = ({
         </ul>
        
         </div >
-            <a href={'tel: +380935893133 '} className="block text-center text-2xl text-red py-8 font-semibold md:text-3xl md:py-5">+38 (093) 5893133 </a>
+            <a href={'tel: +380935893133 '} className="block text-center text-2xl text-red py-8 font-semibold md:text-3xl md:py-5">+420720137259 </a>
     
       </div>
       

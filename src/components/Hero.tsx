@@ -2,11 +2,14 @@ import FixedBtn from "./btnComponents.tsx/Sociale";
 import Link from "next/link";
 import { Cinzel, Roboto_Serif } from "next/font/google";
 import { socialeList } from "@/data/navList";
+import { cs } from '@/data/translations/cs'
+import { uk } from '@/data/translations/uk'
 
 const cinzel = Cinzel({ subsets: ["latin"], weight: ["400"] });
 const vollkorn = Roboto_Serif({ subsets: ["latin"], weight: ["400"] });
 
-const Hero = () => {
+const Hero = ({ locale }: { locale: 'cs' | 'uk' }) => {
+  const { hero } = locale === 'cs' ? cs : uk
   return (
     <section className="overflow-x-hidden relative bgImage w-screen scree text-white ">
       <div className="container max-h-[550px] pt-[110px] md:pt-[140px] md:max-h-[700px] lg:pt-[180px] lg:max-h-[900px]">
@@ -18,12 +21,12 @@ const Hero = () => {
         <h2
           className={`${vollkorn.className} text-center mb-8 uppercase text-lg sm:text-xl md:text-2xl md:mb-10 lg:text-4xl lg:mb-14`}
         >
-          cтудія манікюру та педикюру
+         {hero.subtitle}
         </h2>
         <div className="sm:px-60px md:flex md:justify-center sm:gap-[100px] lg:mb-5 lg:gap-10">
           <div className="flex flex-wrap mx-auto  gap-3 max-w-[265px] sm:text-l md:max-w-[330px] md:text-xl md:gap-5 lg:m-0 lg:text-2xl lg:max-w-[370px]" >
             <a
-              href={"tel: +380935893133"}
+              href={"tel: +420720137259"}
               className="flex gap-6 md:gap-8 transition-all duration-300 hover:text-red hover:font-medium focus:text-red"
             >
               <svg
@@ -32,7 +35,7 @@ const Hero = () => {
               >
                 <use href="/sprite.svg#icon-phone"></use>
               </svg>
-              +38 (093) 5893133 
+              +420720137259 
             </a>
             <Link
               href="https://www.google.com/maps/place/Beautiful+Nails.+%D0%A1%D1%82%D1%83%D0%B4%D1%96%D1%8F+%D0%BC%D0%B0%D0%BD%D1%96%D0%BA%D1%8E%D1%80%D1%83+%D1%82%D0%B0+%D0%BF%D0%B5%D0%B4%D0%B8%D0%BA%D1%8E%D1%80%D1%83/@48.9161174,24.7327395,17z/data=!3m1!4b1!4m6!3m5!1s0x4730c184b9d02d8b:0x545e662ae1fac0e6!8m2!3d48.9161174!4d24.7327395!16s%2Fg%2F11vf3qw1ry?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D"
