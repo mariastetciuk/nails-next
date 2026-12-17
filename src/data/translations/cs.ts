@@ -11,6 +11,7 @@ export const cs = {
   services: {
   headingFirst: 'Naše',
   headingSecond: 'služby',
+  showMore:'Zobrazit více',
   titles: {
     1: 'Modeláž nehtů gel lakem',
     2: 'Zpevnění nehtů',
@@ -45,8 +46,34 @@ about: {
     'Délka procedury je 90 minut.',
   ],
 },
-  revievs: {
-  headingFirst: 'Naš',
-  headingSecond: 'recenze',
+booking: {
+  description: 'Na procedury se můžete objednat prostřednictvím online rezervačního systému, telefonicky nebo přes naše sociální sítě.',
+  button: 'Online rezervace',
 },
+reviews: {
+  headingFirst: 'Naše',
+  headingSecond: 'recenze',
+  allButton: 'Všechny recenze',
+  writeButton: 'Napsat recenzi',
+},
+awards: {
+ headingFirst: 'Naše',
+  headingSecond: 'ocenění',
+},
+team: {
+  heading: 'O nás',
+  description: [
+    " — místo, kde se manikúra stává uměním a péče potěšením, kde je každý detail promyšlený pro vaše pohodlí a dokonalý výsledek. Ke každému klientovi přistupujeme individuálně, odborně vám poradíme s výběrem domácí péče o ruce a nohy a dbáme na bezpečnost každého ošetření, protože veškeré pracovní nástroje procházejí kompletním procesem dezinfekce a sterilizace v souladu s platnými hygienickými požadavky České republiky.",
+    "Naše studio poprvé otevřelo své dveře klientům 1. října 2022. Při péči o klienty vždy spojujeme maximální pohodlí s důrazem na jejich zdraví, díky čemuž jsme si získali jejich uznání.",
+    "Neustále se rozvíjíme, abychom vám i nadále mohli nabízet kvalitní manikúru a pedikúru.",
+    "Beautiful Nails — místo, kde je manikúra víc než jen služba: je to láska k detailům, styl a péče o sebe."
+  ],
+  readMorebtn: 'Číst více',
+},
+footer: {
+  address:'Najdete nás na adrese:',
+  menu:'Menu',
+   developedBy: 'Web vytvořila',
+  rightsReserved: 'Všechna práva vyhrazena.',
+}
 }

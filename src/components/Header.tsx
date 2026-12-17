@@ -1,12 +1,11 @@
 "use client";
 import { getNavLinks } from "@/data/navList";
 import Link from "next/link";
-import { Zilla_Slab } from "next/font/google";
 import BtnOpenMenu from "./btnComponents.tsx/BtnOpenMenu";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 
-const zilla = Zilla_Slab({ subsets: ["latin"], weight: ["500"] });
+
 const Header = ({ locale }: { locale: 'cs' | 'uk' }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const navLinks = getNavLinks(locale)
@@ -64,7 +63,7 @@ const Header = ({ locale }: { locale: 'cs' | 'uk' }) => {
   </Link>
 </nav>
         <nav className="hidden lg:block">
-          <ul className={`${zilla.className} flex gap-5 text-xl`}>
+          <ul className="flex gap-5 text-xl">
             {navLinks.map(({ title, href }) => (
               <li
                 key={title}

@@ -16,7 +16,7 @@ const AboutUs = ({ locale }: { locale: 'cs' | 'uk' }) => {
         <h2 className={` mb-8 text-2xl font-medium text-center md:text-4xl md:mb-10`}>
          {about.heading}
           <span
-            className={`${cinzel.className} pt-1 text-3xl block md:text-5xl`}
+            className="pt-1 text-3xl block md:text-5xl"
           >
             Beautiful Nails
           </span>

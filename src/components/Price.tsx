@@ -64,8 +64,8 @@ const Price = ({ locale }: { locale: 'cs' | 'uk' }) => {
             </li>
           ))}
         </ul>
-        {isPriceItem && currentWidth < 1280 ? <button type='button' onClick={()=>{setIsPriceItem(false)}} className="block mb-10 mx-auto text-red font-medium md:text-xl ">Побачити більше...</button> : ''}
-        <OrderService />
+        {isPriceItem && currentWidth < 1280 ? <button type='button' onClick={()=>{setIsPriceItem(false)}} className="block mb-10 mx-auto text-red font-medium md:text-xl ">{`${services.showMore}...`}</button> : ''}
+        <OrderService locale={locale}/>
       </div>
     </section>
   );

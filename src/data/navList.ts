@@ -50,11 +50,11 @@ export function getNavLinks(locale: "cs" | "uk"): NavLinks[] {
 
 export const socialeList: Array<SocialLinks> = [
   {
-    link: "https://www.instagram.com/beautiful.nails.if",
+    link: "https://www.instagram.com/cz.beautifulnails",
     href: "/sprite.svg#icon-instagram",
   },
   {
-    link: "https://www.facebook.com/beautifulnails.if",
+    link: "https://www.facebook.com/cz.beautifulnails",
     href: "/sprite.svg#icon-facebook",
   },
   {

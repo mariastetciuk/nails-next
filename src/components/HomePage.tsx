@@ -15,9 +15,9 @@ export default function HomePage({ locale }: { locale: 'cs' | 'uk' })  {
       <Gallery locale={locale}/>
       <Price locale={locale}/>
       <AboutUs locale={locale} />
-      <Revievs />
-      <Awards />
-      <Team />
+      <Revievs locale={locale}/>
+      <Awards locale={locale}/>
+      <Team locale={locale}/>
     </main>
   )
 }
